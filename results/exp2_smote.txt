@@ -1,0 +1,30 @@
+Class distribution — Healthy: 65  Unhealthy: 65
+
+==================================================
+  Without SMOTE
+==================================================
+  Random Forest  F1: 0.86 ± 0.08
+  Neural Network F1: 0.76 ± 0.05
+
+==================================================
+  With SMOTE
+==================================================
+  Random Forest  F1: 0.86 ± 0.08
+  Neural Network F1: 0.82 ± 0.12
+
+==================================================
+  Summary
+==================================================
+                       RF (no SMOTE)   RF (SMOTE)   DL (no SMOTE)   DL (SMOTE)
+Mean F1                         0.86         0.86            0.76         0.82
+Std  F1                         0.08         0.08            0.05         0.12
+
+==================================================
+  Comfort Foods Prediction
+==================================================
+                         food rf (no SMOTE) rf (SMOTE) dl (no SMOTE) dl (SMOTE)
+          fried chicken steak       Healthy    Healthy       Healthy  Unhealthy
+fried chicken steak (skinned)       Healthy    Healthy       Healthy  Unhealthy
+              bento (protein)       Healthy    Healthy       Healthy  Unhealthy
+                        bento     Unhealthy  Unhealthy     Unhealthy  Unhealthy
+         tapioca (half sugar)     Unhealthy  Unhealthy     Unhealthy  Unhealthy

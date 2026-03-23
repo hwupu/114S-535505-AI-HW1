@@ -1,0 +1,39 @@
+
+==================================================
+  Feature Importances (all features)
+==================================================
+     is_processed: 0.1891  █████████
+            sugar: 0.1331  ██████
+         calories: 0.1253  ██████
+              fat: 0.1095  █████
+     carbohydrate: 0.1060  █████
+    saturated_fat: 0.0871  ████
+            fiber: 0.0859  ████
+          protein: 0.0811  ████
+           sodium: 0.0662  ███
+        trans_fat: 0.0089  
+         is_drink: 0.0079  
+
+  Sugar importance  : 0.1331
+  Fat importance    : 0.1095
+Plot saved to results/exp3_feature_importance.png
+
+==================================================
+  F1-Score by Feature Subset (5-Fold CV)
+==================================================
+                Subset    Mean F1     Std F1
+  ────────────────────────────────────────────
+          all features       0.86       0.08
+            sugar only       0.63       0.01
+              fat only       0.71       0.13
+           sugar + fat       0.74       0.08
+
+==================================================
+  Comfort Foods Prediction (all-features RF)
+==================================================
+                         food   rf_pred
+          fried chicken steak   Healthy
+fried chicken steak (skinned)   Healthy
+              bento (protein)   Healthy
+                        bento Unhealthy
+         tapioca (half sugar) Unhealthy

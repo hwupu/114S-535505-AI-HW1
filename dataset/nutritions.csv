@@ -1,0 +1,131 @@
+﻿id,chinese,english,calories (kcal/100g),protein (g/100g),fat (g/100g),saturated fat (g/100g),trans fat (g/100g),carbohydrate (g/100g),sugar (g/100g),fiber (g/100g),sodium (mg/100g),is_processed,is_drink,label,reference
+0,希臘優格,greek yogurt,92,6.5,4.7,3,0,5.9,4.6,0,38,0,0,1,https://online.carrefour.com.tw/en/madam-jans/G500006673201.html
+1,高達乾酪,gouda cheese,353,24,28,18,0.9,0.1,0.1,0,680,0,0,1,https://www.green-n-safe.com/Products/Content?id=FKC0010DMBA
+2,法式長棍,baguette,206.2,6.4,0.7,0.1,0,42.6,0.9,2.5,403,1,0,1,https://www.oma-de.com/products_detail/130
+3,法蘭酥,ferratella,473.4,6.4,20.2,10.9,0,66.5,35.5,2.5,302,1,0,0,https://www.green-n-safe.com/Products/Content?id=MCZ0037ABAM
+4,蘇打餅,cracker,521.3,10,27.3,12.9,0,58.9,1.8,2.5,222,1,0,0,https://www.green-n-safe.com/Products/Content?id=FSZ0134TWAA
+5,番茄濃縮汁tomato juice,,25,0.8,0.3,0,0,4.9,3.3,0,2.7,0,1,1,https://www.green-n-safe.com/Products/Content?id=FQE0003JPAC
+6,茶,tea,0,0,0,0,0,0,0,0,0.9,0,1,1,https://online.carrefour.com.tw/en/%E5%8E%9F%E8%90%83/1003004800104.html
+7,泡麵,instant noodle,306,9,14.8,7,0,34.2,0.9,2.5,1140,1,0,0,https://online.carrefour.com.tw/en/%E7%B5%B1%E4%B8%80/1450102200103.html
+8,可樂,coke,42.1,0,0,0,0,10.6,10.6,0,0.6,1,1,0,https://online.carrefour.com.tw/en/cocacola-%E5%8F%AF%E5%8F%A3%E5%8F%AF%E6%A8%82/1000000500124.html
+9,檸檬紅茶,lemon tea,37.2,0,0,0,0,9.3,9.3,0,8.4,1,1,0,https://online.carrefour.com.tw/en/%E8%B2%9D%E6%80%9D%E5%AF%B6%E5%85%92--bessie-byer/1003400500106.html
+10,新貴派,wafer pie,556.3,11.3,33.1,16.9,0,53.8,27.5,1,193.8,1,0,0,https://online.carrefour.com.tw/en/77/1413104700101.html
+11,牛奶糖,caramel candy,428,3.2,13.2,9.2,0.8,74,55.2,0,84,1,0,0,https://24h.pchome.com.tw/prod/DBACCR-A75928041
+12,科學麵,instant noodle snake,488,10.5,22.3,10.9,0,61.4,3,1,1800,1,0,0,https://24h.pchome.com.tw/prod/DBACC4-1900BCIJF
+13,鱈魚香絲,fishnack,332.2,27,1.49,0.9,0,52.9,17.6,0,1708,1,0,0,https://24h.pchome.com.tw/prod/DBACHS-A900GASTY
+14,牛肉乾,beef jerky,388,30,18,9.7,0,26.5,18.5,0,1060,1,0,0,https://24h.pchome.com.tw/prod/DBAC4M-A900A8ZFE?fq=/S/DBACDU
+15,牛奶巧克力,milk chocolate,555,10.8,33.2,16,0.3,53.2,46.6,0,93,1,0,0,https://24h.pchome.com.tw/prod/DBAEHL-A900HSZAV?fq=/S/DBAED0
+16,堅果棒,nut bar,488,12.9,29.2,3.8,0,46.9,22,7,21,1,0,0,https://24h.pchome.com.tw/prod/DBBZ2B-A900HTBBW
+17,薯條,french fries,285,4.3,15.2,1.5,0,32.6,0,2.2,180,1,0,0,https://www.mcdonalds.com.hk/wp-content/uploads/2020/04/nutrition-info.pdf
+18,漢堡,big mac,232,11.9,11.5,4.9,0.3,19.9,3.4,1,438,1,0,0,https://www.mcdonalds.com.hk/wp-content/uploads/2020/04/nutrition-info.pdf
+19,雞塊,nugget,264,15.3,18,2,0,10.1,0,0,466,1,0,0,https://www.mcdonalds.com.hk/wp-content/uploads/2020/04/nutrition-info.pdf
+20,米堡,rice burger,182,5.2,3,1.3,0,32.6,2.1,1,153,1,0,1,https://24h.pchome.com.tw/prod/DBCP02-A900FSEW4
+21,蔥油餅,green onion pie,263,6.2,11,4.7,0,34.8,2.2,1,273,1,0,0,https://24h.pchome.com.tw/prod/QFAHCL-A9006BAIP
+22,水餃 (fit),dumpling (fit),167,13.1,1.8,0.4,0,24.6,3.7,1,412,1,0,1,https://24h.pchome.com.tw/prod/DBCX0R-A900JHEH5?recommend_id=recapi-568575bff5-9pnsr_normal_1774146951_2098838
+23,水餃,dumpling,213.3,7.6,10.1,3.4,0,23,2.2,1,322,1,0,0,https://24h.pchome.com.tw/prod/DBCX0R-1900ID3X4?fq=/S/LXKMQR
+24,肉粽,meat dumpling,242.1,6.5,6.5,2.1,0,39.4,1.6,0,323.4,1,0,0,https://24h.pchome.com.tw/prod/DBCP96-A900HC65B?fq=/S/DBCX5S
+25,納豆,natto,177.9,13.7,7.9,1.1,0,13,2.4,1,513,1,0,1,https://24h.pchome.com.tw/prod/DBCP0Y-A900EO8VJ?fq=/S/DBCP4S
+26,冰淇淋,ice cream,383,2.8,29.7,24.7,0,26,14.8,0,46.4,1,0,0,https://imec.imeifoods.com.tw/products/crispyicecream
+27,鳳梨酥,pineapple cake,444,7.2,19.1,13.6,0.9,60.7,25.7,1,31,1,0,0,https://imec.imeifoods.com.tw/products/golddiamond-pineapplecake
+28,乳清蛋白,whey,400,79.1,5.7,4,0,8.1,8.1,0,323,0,0,1,https://imec.imeifoods.com.tw/products/biomedimei_wproteinpowder-wpc-1bag
+29,蜂蜜蛋糕,honey cake,359,7.2,18.3,3.4,0,41.4,21.6,1,59,1,0,0,https://imec.imeifoods.com.tw/products/ilbhoneycastella
+30,蔬果汁,juice,41.7,0.4,0,0,0,10.1,9.5,0,22,1,1,0,https://imec.imeifoods.com.tw/products/grapeandberryjuice
+31,軟糖,candy,335,5.9,0,0,0,77.9,46.3,0,52.3,1,0,0,https://imec.imeifoods.com.tw/products/probiotic-gummy-grapesstrawberry
+32,肉鬆,meat floss,489,30.6,21,7.3,0,44.3,23.6,0,1040,1,0,0,https://24h.pchome.com.tw/prod/DBAIC9-A900HPL8B
+33,XO干貝醬,xo sauce,484.3,14.9,39.9,6.8,0.5,16.4,8.9,0,1620,1,0,0,https://24h.pchome.com.tw/prod/DBAI0N-A900FC1WW?recommend_id=recapi-568575bff5-wfx55_normal_1774148609_1473759
+34,花生醬,pinut butter,630,21,51,11,0,24,10,6,470,1,0,0,https://24h.pchome.com.tw/prod/DBAK0Q-A9007RO7V?recommend_id=recapi-568575bff5-9pnsr_normal_1774148602_2112726
+35,奶油,butter,751,0.6,82.9,54.9,3.9,0.6,0.6,0,10,1,0,0,https://online.carrefour.com.tw/zh/%E5%AE%89%E4%BD%B3/1503095100101.html
+36,蝦仁,shrimp,96,20,1.8,0.2,0,0,0,0,280,0,0,1,https://24h.pchome.com.tw/prod/DBCY7H-A900JTI3O?fq=/S/DBCY7H
+37,蘋果醋,apple cider vinegar,4.8,0,0,0,0,1.2,0,0,8.6,1,1,1,https://24h.pchome.com.tw/prod/DBAF4F-A90052ZIE?recommend_id=recapi-568575bff5-svqgj_normal_1774149005_2092211
+38,梅子醋 (果糖),plum cider vinegar (fructose),208,0,0,0,0,52,52,0,4,1,1,0,https://24h.pchome.com.tw/prod/DBAH1N-A60391058?recommend_id=recapi-568575bff5-677mk_normal_1774149135_2088164
+39,可可牛奶,milo,71.3,2.1,2.4,1.1,0,11.4,8.9,1,34.5,1,1,0,https://24h.pchome.com.tw/prod/DBARGQ-A900HNA5X
+40,水,water,0,0,0,0,0,0,0,0,0,0,1,1,
+41,八寶粥,mixed congee,95,1.5,0.6,0.1,0,20.8,5,1,15,1,0,0,https://m.10mart.com.tw/product/250430SG0000024
+42,能量飲料,energy drink,48,0,0,0,0,12,11,0,77,1,1,0,https://24h.pchome.com.tw/prod/DBAB4C-A9009EDX2
+43,咖啡,coffee,42,0.9,0.9,0.6,0,7.6,6.9,0,33,1,1,0,https://24h.pchome.com.tw/prod/DBAB3L-1900AC9E9
+48,馬自拉乾酪,mozzarella,302,25,21.8,13.9,0.7,1,1,0,560,1,0,1,https://www.green-n-safe.com/Products/Content?id=FKC0012PLBA
+49,哈瓦第乾酪,havarti,422,19,38,24,1.3,0.1,0.1,0,800,1,0,1,https://www.green-n-safe.com/Products/Content?id=FKC0011DMBA
+A0400301,玉米,corn,97,3.3,2.5,0.7,0,17.8,7,4.7,2,0,0,1,
+A0550601,白飯,cooked rice,182,3.1,0.3,0.1,0,41,0,0.6,2,0,0,1,
+A0810201,即食燕麥片,instant oatmeal,384,11.9,9.6,1.7,0,67.9,0.9,10.5,3,0,0,1,
+A1100101,藜麥,quinoa,361,12.1,6.7,0.9,0,66.8,1.6,8.3,2,0,0,1,
+B0400601,地瓜,sweet potato,115,1.3,0.2,0.1,0,27.8,4.8,2.5,51,0,0,1,
+B0700202,馬鈴薯,potato,68,2.3,0,0,0,14.9,0.4,1.2,2,0,0,1,
+C0110201,杏仁果,almond,568,21.9,49.8,4.2,0,23.2,4.3,9.8,1,0,0,1,
+C0310101,夏威夷豆,macadamia nut,687,7.5,71.6,12.2,0,18.2,4.8,6.3,1,0,0,0,
+C1505101,奇亞子,chia seed,422,21.7,31.8,3.3,0,34.8,0.4,29.7,0,0,0,1,
+D0500201,奇異果,kiwi,52,1.1,0.3,0.1,0,14,9.3,2.7,3,0,0,1,
+D0800401,香蕉,banana,81,1.4,0.3,0.1,0,21.3,11.9,1.7,0,0,0,1,
+D0900301,酪梨,avocado,80,1.4,6.8,2,0,6.3,0.3,2.9,0,0,0,1,
+D15002,芭樂,guava,34,0.7,0.1,0.1,0,10.2,5.5,3.5,1,0,0,1,
+D1700801,無子紅葡萄(含皮),grape,71,0.5,0.1,0,0,19.2,0,0.6,3,0,0,1,
+D32004,蘋果,apple,49,0.2,0.1,0,0,13.9,11.1,1.3,1,0,0,1,
+D5000101,藍莓,blueberries,51,0.5,0.3,0.1,0,13.6,9.1,1.8,0,0,0,1,
+E0200101,胡蘿蔔,carrot,32,1,0.2,0,0,8.5,5.2,2.7,67,0,0,1,
+E2100101,大蒜,garlic,115,6.7,0.2,0.2,0,26.4,1,4.2,4,0,0,1,
+E3000104,高麗菜,cabbage,18,0.8,0,0,0,4.6,3.4,1.1,3,0,0,1,
+E5000101,菠菜,spinach,14,2.2,0.3,0.1,0,2.4,0,1.9,43,0,0,1,
+E5800101,花椰菜,cauliflower,19,1.8,0.1,0,0,4.5,2.5,2,14,0,0,1,
+E5800402,青花菜,broccoli,33,3.4,0.4,0.2,0,6.5,1.8,2.8,13,0,0,1,
+E74004,小番茄,tomato,30,0.9,0.2,0.1,0,7.4,5.1,1.7,6,0,0,1,
+E7500201,甜椒,bell pepper,30,0.8,0.5,0,0,7.1,0,1.6,1,0,0,1,
+F07001,海帶,kelp,14,0.7,0.1,0,0,4.2,0,2.5,216,0,0,1,
+G1300202,杏鮑菇,oyster mushroom,35,2.5,0.2,0.1,0,8.2,0.6,2.9,2,0,0,1,
+H1000201,敏豆莢,french bean,26,1.7,0.2,0.1,0,5.3,1.8,2,4,0,0,1,
+I0108101,牛肉,beef,122,19.4,4.3,2.2,0,3.7,0,0,58,0,0,1,
+I0304101,豬里肌,pork fillet,212,19.2,14.4,5.4,0,0,0,0,40,0,0,1,
+I0308201,五花肉,fatty port belly,368,14.5,33.9,13.5,0,0,0,0,62,0,0,0,
+I0402402,去皮雞胸肉,skinned chicken breast,117,23.3,1.9,0.6,0,0.6,0,0,33,0,0,1,
+I0421001,雞皮,chicken skin,442,11.7,43.4,11.2,0,0,0,0,40,0,0,0,
+J0402301,鮭魚,salmon,158,24.3,6,3.1,0,0,0,0,72,0,0,1,
+J0412003,台灣鯛魚片,tilapia,109,17.9,3.7,1.3,0,1.5,0.1,0,31,0,0,1,
+J31002,牡蠣,oyster,57,9.4,1.6,0.6,0,4.2,0.4,0,148,0,0,1,
+J3200101,干貝,scallop,57,12.7,0.4,0.1,0,1.7,0,0,949,0,0,1,
+J3500401,魷魚,squid,50,11.3,0.2,0,0,3,0,0,239,0,0,1,
+K01001,雞蛋,egg,135,12.7,8.9,3.1,0,1.6,0,0,138,0,0,1,
+L01021,全脂牛乳,whole milk,63,3.1,3.6,2.5,0,4.8,4.4,0,37,0,1,1,
+M2400101,椰子油,coconut oil,883,0,99.9,90.1,0,0,0,0,0,0,0,0,
+M2700101,橄欖油,olive oil,884,0,100,16.3,0,0,0,0,0,0,0,1,
+N0300101,果糖,fructose,297,0,0,0,0,76.9,67.4,0,0,0,0,0,
+N0700201,蜂蜜,honey,315,308,0.2,0.2,0,79.6,61.5,0,0,0,0,0,
+O0700101,咖啡(無糖),espresso,2,0.2,0.1,0,0,0.3,0,0,2,0,1,1,
+O0700301,拿鐵咖啡(無糖),coffee latte,43,3,2,1.3,0,3.4,3,0,28,0,1,1,
+O0701501,紅茶拿鐵,tea latte,27,2,1.4,1,0,1.4,1.8,0,12,0,1,1,
+O0702001,"珍珠奶茶(去冰,微糖)",tapioca (low sugar),75,0.2,2.3,0,0,13.5,5.6,0,0,1,1,0,
+O0702201,"珍珠奶茶(去冰,全糖)",tapioca (full sugar),94,0.2,2.4,0,0,17.9,8.8,0,0,1,1,0,
+O0901601,抹茶粉,mocha powder,295,23.4,6.4,2.9,0,63,4.6,34.7,4,1,0,1,
+P1001301,蕃茄義大利麵醬,tomato sauce,67,3.2,2.5,0.4,0,8.9,6.6,1.6,768,1,0,1,
+P1001701,沙茶醬,shacha sauce,721,10.2,71.8,13.2,0,10.4,0,3.7,421,1,0,0,
+P1003501,蕃茄醬,ketchup,111,1.6,0.1,0,0,26.7,19.7,1.4,1116,1,0,0,
+P1004101,豆瓣醬,bean paste,170,14.2,8.1,1.3,0,12.2,0,4.1,5042,1,0,0,
+P1200101,味噌,miso,206,10.6,4.5,1,0,33.1,18,4.5,4153,1,0,1,
+P1300301,草莓果醬,strawberry jam,269,0.4,1.2,0.8,0,65,55.7,1.6,22,1,0,0,
+Q0700101,可頌,croissant,448,7.3,26.1,14.1,0,47.1,6.6,2.1,360,1,0,0,
+Q0800201,銅鑼燒,dorayaki,328,3.4,9.9,1.9,0,57.2,32,1.9,123,1,0,0,
+Q0900101,乳酪蛋糕,cheese cake,294,7,21.3,13.3,0,19.1,13.7,0.7,153,1,0,0,
+Q1000401,奶酥麵包,soufflé bread,374,9.1,15.7,9.2,0,49.8,15.9,1.1,215,1,0,0,
+Q1000601,波堤,pon de ring,295,2,20.7,9.4,0,50.6,15.3,0.7,389,1,0,0,
+Q1000701,甜甜圈,donut,397,5.3,19.8,7.2,0,50.3,13.4,2,265,1,0,0,
+Q2102301,雞蛋布丁,pudding,110,2.3,3.5,2.4,0,17.3,17,0,66,1,0,0,
+Q2104101,豆花,douhua,59,2,0.9,0.2,0,10.9,12.8,0.8,8,1,0,0,
+Q2104201,傳統豆花,douhua (no sugar),37,3.2,1.9,0.3,0,2.1,0.5,0.6,22,1,0,1,
+Q4100101,方塊酥,cookie,508,7.1,24.1,10.5,0,66.1,14,0.9,4,1,0,0,
+Q4200201,洋芋片,potato chip,549,5.2,34.3,12.8,0,55.8,1.9,2.2,383,1,0,0,
+Q6100601,黑巧克力(85%),chocolate (85%),585,10.9,46.1,29.8,0,38.7,10.7,14.2,5,1,0,1,
+Q6200301,花生糖,peanut candy,556,17.9,35.3,8.3,0,43.3,19.5,3,183,1,0,0,
+Q6900501,棉花糖,marshmallow,331,3.2,0.3,0.2,0,78.9,61.7,0,16,1,0,0,
+Q8100501,鳳梨果乾,dried pineapple,342,2,0.3,0.1,0,84.6,46.3,3.4,182,0,0,0,
+R2000401,通心麵,pasta,355,13.8,1.4,0.3,0,72.6,0,1.8,25,1,0,1,
+R2301101,小籠包,meat bun,239,9.6,15.5,5.6,0,15.9,0,1.2,248,1,0,0,
+R3000101,油條,cruller,548,10.1,40.2,7.1,0,37.3,0.5,1.6,341,1,0,0,
+R4400301,韓式泡菜,kimchi,30,2,0.4,0.1,0,5.8,0.7,2.8,487,1,0,1,
+R4700801,百頁豆腐,beancurd sheets,195,13.4,13.1,2.1,0,6.3,0.1,0.5,425,1,0,0,
+R4700902,板豆腐,traditional tofu,93,9.6,5.5,1,0,1.9,0,1.6,7,1,0,1,
+R5000101,豆漿,soy milk,56,3.2,1.3,0.3,0,9,5.1,2.1,36,1,1,1,
+R5100801,培根,bacon,372,13.5,35.6,13.3,0,0,1.4,0,610,1,0,0,
+R5300501,熱狗,hot dog,257,13.3,18.1,6.6,0,10.2,2.9,0,607,1,0,0,
+R5400201,貢丸,meatball,244,16.6,20.3,7.4,0,0,1.5,0,580,1,0,0,
+R7100501,核桃,walnut,711,14.4,67.4,6.6,0,14.7,3.7,6.2,28,0,0,1,
+R7101601,南瓜子,pumpkin seed,590,30.4,47.9,9.1,0,13.5,1.4,8.3,183,1,0,1,
+R9900102,啤酒,beer,49,0,0,0,0,8.9,0,0,3,1,1,0,
+R9900302,紅葡萄酒,red grape wine,93,0.1,0,0,0,14.8,0,0,3,1,1,0,
